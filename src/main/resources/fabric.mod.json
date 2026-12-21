@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "texturestudio",
+  "version": "${version}",
+  "name": "Texture Studio",
+  "description": "Choose and organize Minecraft base-game item texture styles.",
+  "authors": ["Texture Studio"],
+  "environment": "client",
+  "entrypoints": { "client": ["fr.texturestudio.TextureStudioClient"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
